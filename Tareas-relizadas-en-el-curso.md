@@ -1,1 +1,0 @@
-Se mostrarn todas las tareas que se realicen a lo largo del curso
